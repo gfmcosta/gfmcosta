@@ -1,37 +1,36 @@
-### Heyy!! I'm Gonçalo Costa <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" height="30" />
+# Gonçalo Costa
 
+**Software Team Lead** in Portugal. I build with .NET and Angular, run my own infrastructure, and teach programming at the school I graduated from.
 
-- 🔭 At the moment, I'm working with .NET
-- 🌱 Studying Computer Science
-- ⚡ Skills: Junior Software Developer / Full Stack Developer / Java / .NET CORE / Python / Kotlin / JavaScript / SQL
+[LinkedIn](https://www.linkedin.com/in/gon%C3%A7alo-costa-969801207) · [Email](mailto:gfmcosta03@gmail.com)
 
-<div>
-  <a href="https://github.com/gfmcosta">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gfmcosta&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gfmcosta&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+<br>
+
+### Featured: [Ithaca](https://github.com/gfmcosta/Ithaca)
+
+A self-hosted deploy platform for your own server. Sign in with GitHub, pick your repositories, and ship them with Docker. A push never goes live by itself: it opens a request and waits for your approval.
+
+`ASP.NET Core` `Angular` `Docker` `MIT`
+
+<br>
+
+### Now
+
+- **Leading** a software team working on enterprise content management
+- **Teaching** web development with ASP.NET Core to vocational students
+- **Building** a web app to manage classroom repositories on GitHub
+- **Finishing** a Master's in IoT, after a degree in Computer Engineering
+
+<br>
+
+### Stack
  
-  <div style="display: inline_block"><br>
-  <img align="center" alt="atsoc-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="atsoc-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="atsoc-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="atsoc-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="atsoc-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="atsoc-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="atsoc-DotNet" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg">
-  <img align="center" alt="atsoc-kotlin" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/kotlin/kotlin-original.svg">
-
-</div>
-  
-##
-  
-<div>
- <a href="https://discord.gg/hp2jUrGADp" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
-  <a href = "mailto:goncalofilipecosta@outlook.pt"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
-  <a href = "mailto:gfmcosta03@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/gonçalo-costa-969801207" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="https://github.com/login?return_to=%2Fgfmcosta" target="_blank"><img src="https://img.shields.io/github/followers/gfmcosta?label=Follow&logoColor=red&style=social" target="_blank"></a>
-  
-  ![Snake animation](https://github.com/gfmcosta/gfmcosta/blob/output/github-contribution-grid-snake.svg)
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="C#, .NET, Angular and Docker, plus TypeScript, PostgreSQL, Kotlin, Python and GitHub Actions" src="assets/stack-light.svg">
+</picture>
+ 
+<br>
+ 
+<sub>Off the clock: League of Legends, a FiveM server, and a Proxmox homelab that always needs one more VM.</sub>
+ 
