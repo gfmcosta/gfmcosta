@@ -2,7 +2,7 @@
 
 **Software Team Lead** in Portugal. I build with .NET and Angular, run my own infrastructure, and teach programming at the school I graduated from.
 
-[LinkedIn](https://www.linkedin.com/in/gon%C3%A7alo-costa-969801207) · [Email](mailto:gfmcosta03@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/-goncalocosta-) · [Email](mailto:goncalofilipecosta@outlook.pt)
 
 <br>
 
@@ -32,5 +32,5 @@ A self-hosted deploy platform for your own server. Sign in with GitHub, pick you
  
 <br>
  
-<sub>Off the clock: League of Legends, a FiveM server, and a Proxmox homelab that always needs one more VM.</sub>
+<sub>Off the clock: Video Games, Sports, and a Proxmox homelab that always needs one more VM.</sub>
  
